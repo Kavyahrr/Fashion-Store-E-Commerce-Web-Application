@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Fashion Store E-Commerce Web Application
 
 Fashion Store is a user-facing fashion e-commerce web application built using Java Servlets, JSP, JDBC, MySQL, Maven, HTML, CSS, and JavaScript.
@@ -186,7 +186,6 @@ No real payment gateway is integrated.
 ## Author
 
 Kavya D
-=======
-# Fashion-Store-E-Commerce-Web-Application
-Fashion e-commerce web app using Java Servlets, JSP, JDBC, MySQL, Maven, and Tomcat with cart, checkout, payment, and order management.
->>>>>>> d17dea9decd49f29ba221db05dd919e7a0f1e8dd
+
+
+
