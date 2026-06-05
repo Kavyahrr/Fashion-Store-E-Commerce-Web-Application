@@ -1,0 +1,122 @@
+.auth-page {
+    width: 88%;
+    max-width: 860px;
+    margin: 44px auto;
+}
+
+.auth-card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 42px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+
+.auth-form-box h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.auth-subtitle {
+    color: #777777;
+    margin-bottom: 26px;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.auth-form input,
+.auth-form textarea {
+    width: 100%;
+    border: 1px solid #e7d8d1;
+    border-radius: 14px;
+    padding: 14px 16px;
+    font-size: 15px;
+    outline: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.auth-form textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.auth-form input:focus,
+.auth-form textarea:focus {
+    border-color: #ff7a1a;
+}
+
+.auth-btn {
+    width: 180px;
+    border: none;
+    cursor: pointer;
+    margin-top: 6px;
+}
+
+.auth-switch {
+    margin-top: 24px;
+    color: #777777;
+}
+
+.auth-switch a {
+    color: #ff7a1a;
+    font-weight: 700;
+}
+
+.error-message,
+.success-message {
+    padding: 12px 14px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    font-weight: 600;
+}
+
+.error-message {
+    background: #ffe7e2;
+    color: #b83220;
+}
+
+.success-message {
+    background: #e9f8ee;
+    color: #267a3e;
+}
+
+@media (max-width: 700px) {
+    .auth-card {
+        padding: 28px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-btn {
+        width: 100%;
+    }
+}
+.login-image,
+.register-image {
+    background: linear-gradient(135deg, #fff4ee, #ffd5c2);
+    position: relative;
+}
+
+.login-image::after,
+.register-image::after {
+    content: "Fashion Store";
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: #ff7a1a;
+    font-size: 24px;
+    font-weight: 700;
+}
+
